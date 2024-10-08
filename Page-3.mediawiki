@@ -1,11 +1,20 @@
 {| class="wikitable"
-! Artiste
-! Style
 ! Année de Percée
+! 2018
+! 2019
+! 2020
+! 2021
+! 2022
+! 2023
+! 2024
 |-
-| Laylow || Cybernétique, futuriste || 2019
+| 2018|| Cybernétique, futuriste || 2019
 |-
-| Ziak || Drill sombre || 2020
+| 2019|| Drill sombre || 2020
 |-
-| Freeze Corleone || Agressif, controversé || 2020
+| 2020|| Agressif, controversé || 2020
+|-
+| 2020|| Agressif, controversé || 2020
+|-
+| 2020|| Agressif, controversé || 2020
 |}
