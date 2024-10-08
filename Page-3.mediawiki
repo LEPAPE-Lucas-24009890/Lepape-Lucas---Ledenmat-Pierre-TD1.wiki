@@ -1,20 +1,49 @@
-{| class="wikitable"
-! Année de Percée
-! 2018
-! 2019
-! 2020
-! 2021
-! 2022
-! 2023
-! 2024
+{| class="wikitable" style="text-align:center; width:100%;"
+! Année de Percée !! Artistes
 |-
-| 2018|| Cybernétique, futuriste || 2019
+| rowspan="2" | 2019 || Laylow
 |-
-| 2019|| Drill sombre || 2020
+| NeS
 |-
-| 2020|| Agressif, controversé || 2020
+| rowspan="2" | 2020 || Ziak
 |-
-| 2020|| Agressif, controversé || 2020
+| Freeze Corleone
 |-
-| 2020|| Agressif, controversé || 2020
+| rowspan="3" | 2021 || Luther
+|-
+| Yvnnis
+|-
+| La Fève
+|-
+| rowspan="8" | 2022 || Luv Resval
+|-
+| So La Lune
+|-
+| J9ueve
+|-
+| Zamdane
+|-
+| Rounhaa
+|-
+| Abel31
+|-
+| Houdi
+|-
+| Malo
+|-
+| rowspan="8" | 2023 || Khali
+|-
+| Mairo
+|-
+| 8ruki
+|-
+| Bu$hi
+|-
+| Jolagreen23
+|-
+| Baby Hayabusa
+|-
+| Kay The Prodigy
+|-
+| Walace Cleaver
 |}
