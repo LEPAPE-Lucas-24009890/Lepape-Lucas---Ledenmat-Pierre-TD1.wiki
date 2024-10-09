@@ -1,3 +1,7 @@
+= Qui sont les artistes rap de la "New Wave" ? =
+
+== Tableau d'artistes ==
+
 {| class="wikitable" align="right"
 |-
 ! Année de Percée !! Artistes
@@ -24,19 +28,13 @@
 |-
 | 2022 || Zamdane
 |-
-| 2022 || Rounhaa
-|-
 | 2022 || Abel31
 |-
 | 2022 || Houdi
 |-
-| 2022 || Malo
-|-
 | 2022 || Khali
 |-
 | 2022 || Mairo
-|-
-| 2022 || 8ruki
 |-
 | 2022 || Bu$hi
 |-
@@ -48,6 +46,8 @@
 |-
 | 2023 || Walace Cleaver
 |}
+
+Voici alors une liste non exhaustive des rappeurs ayant émerger et étant caractérisé par la "New Wave". On peut alors voir ici que malgré l'apparition de ce mouvement début des années 2020, celui-ci à connu une forte évolution durant l'année 2022.
 
 == So La Lune ==
 [[https://github.com/Lucas-lpp/Lepape-Lucas---Ledenmat-Pierre-TD1/blob/91441b65f23625e2acc86e11ea83f2bc609bc766/SoLaLune.jpg|frame|So La Lune]]
