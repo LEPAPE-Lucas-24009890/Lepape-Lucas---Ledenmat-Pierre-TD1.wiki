@@ -1,51 +1,59 @@
-{| class="wikitable" style="text-align:center; width:100%;"
+{| class="wikitable" align="right"
+|-
 ! Année de Percée !! Artistes
 |-
-| rowspan="2" | 2019 || Laylow
+| 2019 || Laylow
 |-
-| NeS
+| 2019 || NeS
 |-
-| rowspan="2" | 2020 || Ziak
+| 2020 || Ziak
 |-
-| Freeze Corleone
+| 2020 || Freeze Corleone
 |-
-| rowspan="3" | 2021 || Luther
+| 2021 || Luther
 |-
-| Yvnnis
+| 2021 || Yvnnis
 |-
-| La Fève
+| 2021 || La Fève
 |-
-| rowspan="8" | 2022 || Luv Resval
+| 2021 || Luv Resval
 |-
-| So La Lune
+| 2021 || So La Lune
 |-
-| J9ueve
+| 2021 || J9ueve
 |-
-| Zamdane
+| 2022 || Zamdane
 |-
-| Rounhaa
+| 2022 || Rounhaa
 |-
-| Abel31
+| 2022 || Abel31
 |-
-| Houdi
+| 2022 || Houdi
 |-
-| Malo
+| 2022 || Malo
 |-
-| rowspan="8" | 2023 || Khali
+| 2022 || Khali
 |-
-| Mairo
+| 2022 || Mairo
 |-
-| 8ruki
+| 2022 || 8ruki
 |-
-| Bu$hi
+| 2022 || Bu$hi
 |-
-| Jolagreen23
+| 2023 || Jolagreen23
 |-
-| Baby Hayabusa
+| 2023 || Baby Hayabusa
 |-
-| Kay The Prodigy
+| 2023 || Kay The Prodigy
 |-
-| Walace Cleaver
+| 2023 || Walace Cleaver
 |}
 
-[[https://github.com/Lucas-lpp/Lepape-Lucas---Ledenmat-Pierre-TD1/blob/91441b65f23625e2acc86e11ea83f2bc609bc766/SoLaLune.jpg|frame|Description de l'image]]
+== So La Lune ==
+[[https://github.com/Lucas-lpp/Lepape-Lucas---Ledenmat-Pierre-TD1/blob/91441b65f23625e2acc86e11ea83f2bc609bc766/SoLaLune.jpg|frame|So La Lune]]
+
+== LayLow ==
+[[https://github.com/Lucas-lpp/Lepape-Lucas---Ledenmat-Pierre-TD1/blob/91441b65f23625e2acc86e11ea83f2bc609bc766/Laylow.jpg|frame|So La Lune]]
+
+== Zamdane ==
+[[https://github.com/Lucas-lpp/Lepape-Lucas---Ledenmat-Pierre-TD1/blob/91441b65f23625e2acc86e11ea83f2bc609bc766/Zamdane.jpg|frame|So La Lune]]
