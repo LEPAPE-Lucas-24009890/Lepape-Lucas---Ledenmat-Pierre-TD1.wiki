@@ -57,6 +57,7 @@ De plus il accordent une grande importance à l'image, que ce soit à travers de
 Pour finir, chacun d'eux met en avant une sensibilité marquée, que ce soit dans leur textes ou leur manière de poser, en décalage avec le rap plus brut des générations précédentes.
 
 <br><br><br><br><br><br><br>
+
 == So La Lune ==
 [[https://github.com/Lucas-lpp/Lepape-Lucas---Ledenmat-Pierre-TD1/blob/91441b65f23625e2acc86e11ea83f2bc609bc766/SoLaLune.jpg|frame|So La Lune]]
 Parmi les artistes de la New Wave, '''So La Lune''' se présente comme une '''figure incontournable''', connu pour sa voix atypique mais également sa productivité sans faille, puisque So La Lune sortira pas moins de 7 projet entre mars et décembre 2021.
@@ -73,6 +74,6 @@ Zamdane, d'origine marocaine, a apporté une touche internationale au rap franco
 
 Exemple de clip, de Khali :
 
-[[KHALI - FOREVER.mp4|frame|clip Khali]]
+[[KHALI - FOREVER.mp4|thumb|clip Khali]]
 
 En résumé, particulièrement So La Lune, Laylow et Zamdane incarnent la New Wave par leur capacité à renouveler les codes du rap, en mettant en avant des approches introspectives, visuellement innovantes et tournées vers l'expérimentation sonore.
